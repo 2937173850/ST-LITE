@@ -14,4 +14,11 @@ SillyTavern Lightweight Engine — 独立、可逆、移动端优先的通用前
 
 ## 开发
 main 保存稳定基线，dev 用于开发讨论及实验。正式版本须回归验证、记录 CHANGELOG 并保留可回退标签。
-V0.1 仅监测，不执行优化。后续路线以 dev 的 docs 文档为准（待初始化）。
+V0.1 仅监测，不执行优化。后续路线以 dev 的 docs 文档为准。
+
+## 开发文档
+- [路线图](docs/ROADMAP.md)
+- [版本管理](docs/DEVELOPMENT.md)
+- [V0.1 设计讨论稿](docs/V0.1-DESIGN.md)
+- [测试协议](docs/TESTING.md)
+- [开发进度](docs/PROGRESS.md)
